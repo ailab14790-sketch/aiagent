@@ -50,9 +50,8 @@ def create_research_report(topic: str) -> str:
         raise ValueError("Add GEMINI_API_KEY in Streamlit Cloud → Settings → Secrets.")
 
     llm = LLM(
-        model="gemini/gemini-2.5-flash",
+        model="gemini/gemini-3.5-flash-lite",
         api_key=api_key,
-        temperature=0.2,
     )
 
     researcher = Agent(
